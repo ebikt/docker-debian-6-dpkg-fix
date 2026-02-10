@@ -1,0 +1,14 @@
+Source: dpkg-fsload-patch
+Section: admin
+Priority: required
+Maintainer: Tomas Ebenlendr <ebik@ucw.cz>
+Uploaders: Tomas Ebenlendr <ebik@ucw.cz>
+Standards-Version: 3.9.1
+
+Package: dpkg-fsload-patch
+Architecture: any
+Essential: yes
+Replaces: dpkg
+Depends: dpkg (= ${binary:Version})
+Description: patched dpkg and dpkg-query for docker
+ Original dpkg and dpkg-query on squeeze segfaults in docker.
